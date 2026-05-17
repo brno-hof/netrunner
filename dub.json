@@ -1,0 +1,16 @@
+{
+	"authors": [
+		"Bruno Hoffmann"
+	],
+	"copyright": "Copyright © 2025, Bruno Hoffmann",
+	"dependencies": {
+		"dlua54": {
+			"path": "$HOME/dlua54"
+		},
+		"raylib-d": "~>5.5.1"
+	},
+	"libs": [ "raylib" ],
+	"description": "A game about netrunning.",
+	"license": "MIT",
+	"name": "netrunner"
+}

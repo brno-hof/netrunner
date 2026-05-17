@@ -1,0 +1,7 @@
+{
+	"fileVersion": 1,
+	"versions": {
+		"dlua54": {"path":"../dlua-5-4"},
+		"raylib-d": "5.5.1"
+	}
+}
